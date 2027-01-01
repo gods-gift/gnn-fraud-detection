@@ -1,0 +1,9 @@
+# torch is NOT listed: setup.ps1 reuses an existing torch (CPU is fine) or installs the CPU wheel.
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+xgboost>=2.0
+torch_geometric>=2.5
+matplotlib>=3.8
+pytest>=8.0

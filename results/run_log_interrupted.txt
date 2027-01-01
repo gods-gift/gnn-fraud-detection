@@ -1,0 +1,9 @@
+nodes 203,769  edges 234,355  train/val/test labelled 26,905/2,989/16,670  illicit rate (train) 0.110
+
+=== feature set: local (93 features) ===
+  logreg         test F1 0.405
+  rf             test F1 0.742
+  xgb            test F1 0.754
+  xgb+graphfeat  test F1 0.776
+  mlp            test F1 0.638
+  gcn_plain      test F1 0.552

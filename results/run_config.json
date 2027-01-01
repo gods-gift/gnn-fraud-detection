@@ -1,0 +1,14 @@
+{
+  "quick": false,
+  "seeds": 3,
+  "epochs": 200,
+  "patience": 30,
+  "threads": 6,
+  "device": "cpu",
+  "out": "results",
+  "fresh": false,
+  "resume": false,
+  "synthetic": false,
+  "total_seconds": 7.7,
+  "torch": "2.14.0+cpu"
+}
